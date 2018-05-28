@@ -1,1 +1,1 @@
-# Welcome to the PSJoy_Server wiki!
+# Welcome to the PSJoy server wiki!
