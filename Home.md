@@ -26,7 +26,7 @@ If you didn't changed the port settings be sure that following ports are open:
 
 **TCP** 39696, 39697
 
-**UDP** 39698, 39705, 39710
+**UDP** 39697, 39698, 39705, 39710
 
 # Questions, Bugs, Help?
 
