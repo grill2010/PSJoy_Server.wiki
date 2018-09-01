@@ -2,7 +2,7 @@
 
 # Setup PS4 Remote Play
 
-In order to use PSJoy and to be able to stream the content of your PS4 to your Smartphone or to send emulated Dualshock inputs to your PS4, you need to setup and install the official PS4 Remote Play program from Sony on your Windows PC. You can download the offical PS4 Remote Play from the [Sony PS4 Remote Play website](https://remoteplay.dl.playstation.net/remoteplay/lang/en/index.html). The introduction below is just a copy of the description of the official PS4 Remote Play website. Please be aware that the official PS4 Remote Play only works on Windows 8.1 and above. There are several ways to make it work for Windows 7 but there is no guarantee that it will work. If you want to use the PSJoy server on Windows 7 use the _**portable**_ server version (no support is offered if you use an operating System below Windows 8.1). General recommendation is to update your OS to Windows 10.
+In order to use PSJoy and to be able to stream the content of your PS4 to your Smartphone or to send emulated Dualshock inputs to your PS4, you need to setup and install the official PS4 Remote Play program from Sony on your Windows PC. You can download the offical PS4 Remote Play from the [Sony PS4 Remote Play website](https://remoteplay.dl.playstation.net/remoteplay/lang/en/index.html). The introduction below is just a copy of the description of the official PS4 Remote Play website. Please be aware that the official PS4 Remote Play only works on Windows 8.1 and above. There is no known way to make the official PS4 RemotePlay work for Windows 7 so the general recommendation is to update your OS to Windows 10.
 
 ### Getting ready
 
