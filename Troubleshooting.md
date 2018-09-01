@@ -38,7 +38,7 @@ If the PSJoy server installer gets stuck on your PC you can try to download the 
 
 PSJoy will work in combination with the official PS4 RemotePlay app. PSJoy is treated by the official PS4 RemotePlay program as an ordinary Dualshock gamepad once it is captured. As long as your PS4 game meets the requirement to be playable via the official PS4 RemotePlay program you can control it with PSJoy.
 
-### 7.Capturing PS4 Remote Play is not working
+### 7. Capturing PS4 Remote Play is not working
 
 If the capturing is not working it is most likely because your Antivirus is blocking the capturing process. Be sure that your Antivirus is not blocking any actions of PSJoy. Sometimes it is possible that the capturing process was finished successfully but you are still not able to emulate gamepad inputs. In that case simple release and recapture the PS4 Remote Play process. If that's not working restart the PS4 Remote Play and the PSJoy server.
 
