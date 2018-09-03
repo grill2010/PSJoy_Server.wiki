@@ -8,8 +8,8 @@
 6. [Game support](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#6-game-support)
 7. [Capturing PS4 Remote Play is not working](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting/_edit#7-capturing-ps4-remote-play-is-not-working)
 8. [Video stream is laggy or slow](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#8-video-stream-is-laggy-or-slow)
-9. [No video display on Smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#9-no-video-displayd-on-smartphone)
-10. [No audio on Smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#10-no-audio-on-smartphone)
+9. [No video display on smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#9-no-video-displayd-on-smartphone)
+10. [No audio on smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#10-no-audio-on-smartphone)
 11. [Others](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#11-others)
 
 ### 1. Firewall
@@ -24,9 +24,9 @@ If it doesn't work please contact the support team of you specifc Antivirus prog
 
 ### 3. Network
 
-If you are using WiFi, it is important that your Smartphone and your PC are registered in the same network. If not, you are not able to establish a connection.
+If you are using WiFi, it is important that your smartphone and your PC are registered in the same network. If not, you are not able to establish a connection.
 
-If you have some problems with your WiFi and your Bluetooth you can either create a mobile hotspot or you can share your Smartphone's internet connection with USB tethering.
+If you have some problems with your WiFi and your Bluetooth you can either create a mobile hotspot or you can share your smartphone's internet connection with USB tethering.
 
 ### 4. Bluetooth
 
@@ -50,11 +50,11 @@ If the capturing is not working it is most likely because your Antivirus is bloc
 
 It is highly recommended to use a wired (Ethernet) connection from your PS4 and your PC to your router or use at least a 5 Ghz WiFi for minimum delays on WiFi. Be sure that there is no delay or lag in the official PS4 RemotePlay application while streaming. PSJoy can only be as fast as the official PS4 RemotePlay. Furthermore, be sure that your PC meets the [hardware requirements](https://github.com/grill2010/PSJoy_Server/wiki#requirements). You can also reduce the stream quality in the PSJoy server in order to speed up the video encoding speed. (E.g. reduce the resolution, reduce the bitrate, increase keyframe inteval)
 
-### 9. No video displayd on Smartphone
+### 9. No video displayd on smartphone
 
 Be sure that port **39705** is open and that PSJoy is not blocked by your Antivirus program. Furthermore, be sure that you have successfully captured the PS4 Remote Play program. If it is still not working please feel free to contact me at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>.
 
-### 10. No audio on Smartphone
+### 10. No audio on smartphone
 
 Be sure that port **39710** is open and that PSJoy is not blocked by your Antivirus program. PSJoy is capturing the whole audio on your PC, some Antivirus programs will block this capturing process. Please be sure that PSJoy is not blocked by your Antivirus program. If you still have some problems feel free to contact me at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>.
 
