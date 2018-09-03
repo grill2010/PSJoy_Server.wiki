@@ -2,7 +2,7 @@
 
 # Setup PS4 Remote Play
 
-In order to use PSJoy and to be able to stream the content of your PS4 to your Smartphone or to send emulated Dualshock inputs to your PS4, you need to setup and install the official PS4 Remote Play program from Sony on your Windows PC. You can download the offical PS4 Remote Play from the [Sony PS4 Remote Play website](https://remoteplay.dl.playstation.net/remoteplay/lang/en/index.html). The introduction below is just a copy of the description of the official PS4 Remote Play website. Please be aware that the official PS4 Remote Play only works on Windows 8.1 and above. There is no known way to make the official PS4 RemotePlay work for Windows 7 so the general recommendation is to update your OS to Windows 10.
+In order to use PSJoy and to be able to stream the content of your PS4 to your smartphone or to send emulated Dualshock inputs to your PS4, you need to setup and install the official PS4 Remote Play program from Sony on your Windows PC. You can download the offical PS4 Remote Play from the [Sony PS4 Remote Play website](https://remoteplay.dl.playstation.net/remoteplay/lang/en/index.html). The introduction below is just a copy of the description of the official PS4 Remote Play website. Please be aware that the official PS4 Remote Play only works on Windows 8.1 and above. There is no known way to make the official PS4 RemotePlay work for Windows 7 so the general recommendation is to update your OS to Windows 10.
 
 ### Getting ready
 
@@ -37,9 +37,9 @@ Before using this application, you'll need to do the following on your PS4 syste
 
 > * You'll need to pair your PS4 system and computer manually if you haven't activated your PS4 system as your primary system, or if the offical PS4 Remote Play application can't find your PS4 system. Connect your computer and PS4 system over the same network, and then follow the on-screen instructions.
 > * Some games do not support Remote Play.
-> * The PSJoy server will stream all the audio of your PC to your Smartphone and not only the sound of the PS4 Remote Play program.
-> * You can mute your PC and you will still hear the sound of your PC on your Smartphone. (click on the volume icon of Windows to disable the sound output, volume should still be set to a value greater than 0)
-> * If you completely set the volume to 0 on your PC, you will hear no sound on your Smartphone.
+> * The PSJoy server will stream all the audio of your PC to your smartphone and not only the sound of the PS4 Remote Play program.
+> * You can mute your PC and you will still hear the sound of your PC on your smartphone. (click on the volume icon of Windows to disable the sound output, volume should still be set to a value greater than 0)
+> * If you completely set the volume to 0 on your PC, you will hear no sound on your smartphone.
 
 ## When Remote Play is not available
 
