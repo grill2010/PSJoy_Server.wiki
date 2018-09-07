@@ -8,10 +8,10 @@
 6. [Game support](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#6-game-support)
 7. [Capturing PS4 Remote Play is not working](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting/_edit#7-capturing-ps4-remote-play-is-not-working)
 8. [Video stream is laggy or slow](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#8-video-stream-is-laggy-or-slow)
-9. [Stream over internet has bad quality and is very laggy](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#9-no-video-displayd-on-smartphone)
-9. [No video display on smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#9-no-video-displayd-on-smartphone)
-10. [No audio on smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#10-no-audio-on-smartphone)
-11. [Others](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#11-others)
+9. [Stream over internet has bad quality and is very laggy](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#9-stream-over-internet-has-bad-quality-and-is-very-laggy)
+10. [No video display on smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#9-no-video-displayd-on-smartphone)
+11. [No audio on smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#10-no-audio-on-smartphone)
+12. [Others](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#11-others)
 
 ### 1. Firewall
 
