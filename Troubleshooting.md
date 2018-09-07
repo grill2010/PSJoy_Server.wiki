@@ -8,6 +8,7 @@
 6. [Game support](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#6-game-support)
 7. [Capturing PS4 Remote Play is not working](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting/_edit#7-capturing-ps4-remote-play-is-not-working)
 8. [Video stream is laggy or slow](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#8-video-stream-is-laggy-or-slow)
+9. [Stream over internet has bad quality and is very laggy](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#9-no-video-displayd-on-smartphone)
 9. [No video display on smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#9-no-video-displayd-on-smartphone)
 10. [No audio on smartphone](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#10-no-audio-on-smartphone)
 11. [Others](https://github.com/grill2010/PSJoy_Server/wiki/Troubleshooting#11-others)
@@ -50,14 +51,18 @@ If the capturing is not working it is most likely because your Antivirus is bloc
 
 It is highly recommended to use a wired (Ethernet) connection from your PS4 and your PC to your router or use at least a 5 Ghz WiFi for minimum delays on WiFi. Be sure that there is no delay or lag in the official PS4 RemotePlay application while streaming. PSJoy can only be as fast as the official PS4 RemotePlay. Furthermore, be sure that your PC meets the [hardware requirements](https://github.com/grill2010/PSJoy_Server/wiki#requirements). You can also reduce the stream quality in the PSJoy server in order to speed up the video encoding speed. (E.g. reduce the resolution, reduce the bitrate, increase keyframe inteval)
 
-### 9. No video displayd on smartphone
+### 9. Stream over internet has bad quality and is very laggy
+
+To stream the content from your PC to your smartphone over the internet you require a very fast connection on both your PC and your Smartphone. In order to reduce errors in the stream you can increase the FEC percentage in the DroidJoy server settings. A recommended FEC value for streaming over the internet is 35. Please note that a higher FEC percentage requires more bandwidth.
+
+### 10. No video displayed on smartphone
 
 Be sure that port **39705** is open and that PSJoy is not blocked by your Antivirus program. Furthermore, be sure that you have successfully captured the PS4 Remote Play program. If it is still not working please feel free to contact me at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>.
 
-### 10. No audio on smartphone
+### 11. No audio on smartphone
 
 Be sure that port **39710** is open and that PSJoy is not blocked by your Antivirus program. PSJoy is capturing the whole audio on your PC, some Antivirus programs will block this capturing process. Please be sure that PSJoy is not blocked by your Antivirus program. If you still have some problems feel free to contact me at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>.
 
-### 11. Others
+### 12. Others
 
 If you still have any problems, please feel free to contact me at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>. I will do my best to help you with your problem.
