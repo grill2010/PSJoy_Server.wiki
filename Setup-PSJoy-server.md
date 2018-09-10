@@ -26,12 +26,20 @@ Just click "Start" to automatically launch the official PS4 Remote Play program.
 
 # 3. Capture the official PS4 Remote Play program
 
-After the PS4 Remote Play program has been successfully launched you can click "Capture" to capture the program. You also have the possibility here to check the "Auto capture Remote Play" checkbox if you wish to auto capture the PS4 Remote Play program the next time you start the PSJoy server. Be aware that your antivirus can block the capture process. If that's the case you have to make an exception for the PSJoy server in your antivirus program. Without these special permissions PSJoy will not work and you will not be able to control your games.
+After the PS4 Remote Play program has been successfully launched you can click "Capture" to capture the program. You also have the possibility here to check the "Auto capture Remote Play" checkbox if you wish to auto capture the PS4 Remote Play program the next time you start the PSJoy server. Be aware that your antivirus can block the capture process. If that's the case you have to make an exception for the PSJoy server in your antivirus program. Without these special permissions PSJoy will not work and you will not be able to control your games. Be sure you have unplugged all physically attached Dualshock gamepads from your PC before you click "Capture". It is recommended that you deactivate the "Use keyboard" option in the official PS4 Remote Play program as it can sometimes interfere the Dualshock emulation.
 
 ![Capture RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/3_CaptureRemotePlay.PNG)
 
 As the PSJoy server is recording and streaming the PCs audio to your smartphone you might get a warning from your antivirus software too. You can find such an example warning dialog in the image below. Please be aware that if you do not grant the PSJoy server access to record your PCs audio you will not be able to stream the sound to your smartphone.
 
 ![Capture RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/4_AllowAudioSignale.PNG)
+
+# 4. Successfully captured the official PS4 Remote Play program
+
+If you have successfully captured the PS4 Remote Play app, you will see a similar result like it is shown in the images below. The PS4 Remote Play program should now think that a Dualshock gamepad is connected. If not stop the official PS4 Remote Play program and try to re-capture it again. In rare cases this needs several attempts in order to work.
+
+![Captured RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/5_SuccessfullyCaptured.PNG)
+
+After the capturing process the official PS4 Remote Play program should automatically try to connect to your PS4 (otherwise just click "Start"). Be aware that the official PS4 Remote Play program has to be fully configured in order to successfully connect to your PS4.  You can find a short introduction [here (https://github.com/grill2010/PSJoy_Server/wiki/Setup-PS4-Remote-Play). Sometimes the PS4 Remote Play program needs several attempts to establish a connection. Don't get confused about randomly appearing PS4 Login Window if you have entered your user data successfully before. Just 
 
 *** coming soon ***
