@@ -26,8 +26,12 @@ Just click "Start" to automatically launch the official PS4 Remote Play program.
 
 # 3. Capture the official PS4 Remote Play program
 
-After the PS4 Remote Play program has been successfully launched you can click "Capture" to capture the program. You also have the possibility here to check the "Auto capture Remote Play" checkbox if you wish to auto capture the PS4 Remote Play program the next time you start the PSJoy server. Be aware that your Antivirus can block the capture process. If that's the case you have to make an exception for the PSJoy server in your antivirus program. Without these special permissions PSJoy will not work and you will not be able to control your games.
+After the PS4 Remote Play program has been successfully launched you can click "Capture" to capture the program. You also have the possibility here to check the "Auto capture Remote Play" checkbox if you wish to auto capture the PS4 Remote Play program the next time you start the PSJoy server. Be aware that your antivirus can block the capture process. If that's the case you have to make an exception for the PSJoy server in your antivirus program. Without these special permissions PSJoy will not work and you will not be able to control your games.
 
 ![Capture RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/3_CaptureRemotePlay.PNG)
+
+As the PSJoy server is recording and streaming the PCs audio to your smartphone you might get a warning from your antivirus software too. You can find such an example warning dialog in the image below. Please be aware that if you do not grant the PSJoy server access to record your PCs audio you will not be able to stream the sound to your smartphone.
+
+![Capture RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/4_AllowAudioSignale.PNG)
 
 *** coming soon ***
