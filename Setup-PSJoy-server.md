@@ -16,6 +16,12 @@ If you haven't already installed the official PS4 Remote Play program, just down
 
 ![No RemotePlay found](http://grill2010.github.io/images/psJoy/psJoySetup/1_NoRemotePlayFound.PNG)
 
-Once the official PS4 Remote Play program has been found on your PC you can finally start capturing the program. Be aware that you first have to configure the offcial PS4 Remote Play program so that it can connect to your PS4. You can find a short introduction [here](https://github.com/grill2010/PSJoy_Server/wiki/Setup-PS4-Remote-Play).
+# 3. Start the official PS4 Remote Play program
+
+Once the official PS4 Remote Play program has been found on your PC you can finally start capturing the program. Be aware that you first have to configure the official PS4 Remote Play program so that it can connect to your PS4. You can find a short introduction [here](https://github.com/grill2010/PSJoy_Server/wiki/Setup-PS4-Remote-Play).
+
+Just click "Start" to automatically launch the official PS4 Remote Play program. You can choose if you want to automatically launch the PS4 Remote Play program once the PSJoy server starts by check the "Auto start Remote Play" checkbox.
+
+![RemotePlay found](http://grill2010.github.io/images/psJoy/psJoySetup/2_RemotePlayFound.PNG)
 
 *** coming soon ***
