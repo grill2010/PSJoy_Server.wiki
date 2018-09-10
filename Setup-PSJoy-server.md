@@ -36,10 +36,10 @@ As the PSJoy server is recording and streaming the PCs audio to your smartphone 
 
 # 4. Successfully captured the official PS4 Remote Play program
 
-If you have successfully captured the PS4 Remote Play app, you will see a similar result like it is shown in the images below. The PS4 Remote Play program should now think that a Dualshock gamepad is connected. If not stop the official PS4 Remote Play program and try to re-capture it again. In rare cases this needs several attempts in order to work.
+If you have successfully captured the PS4 Remote Play app, you will see a similar result like it is shown in the images below. The PS4 Remote Play program should now think that a Dualshock gamepad is connected. If not, stop the official PS4 Remote Play program and try to re-capture it again. In rare cases this needs several attempts in order to work.
 
 ![Captured RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/5_SuccessfullyCaptured.PNG)
 
-After the capturing process the official PS4 Remote Play program should automatically try to connect to your PS4 (otherwise just click "Start"). Be aware that the official PS4 Remote Play program has to be fully configured in order to successfully connect to your PS4.  You can find a short introduction [here (https://github.com/grill2010/PSJoy_Server/wiki/Setup-PS4-Remote-Play). Sometimes the PS4 Remote Play program needs several attempts to establish a connection. Don't get confused about randomly appearing PS4 Login Window if you have entered your user data successfully before. Just 
+After the capturing process the official PS4 Remote Play program should automatically try to connect to your PS4 (otherwise just click "Start"). Be aware that the official PS4 Remote Play program has to be fully configured in order to successfully connect to your PS4. You can find a short introduction [here](https://github.com/grill2010/PSJoy_Server/wiki/Setup-PS4-Remote-Play). Sometimes the PS4 Remote Play program needs several attempts to establish a connection. Don't get confused about randomly appearing PS4 Login Window if you have already entered your user data successfully before. Just cancel the Login Dialog and try to re-capture the program again.
 
 *** coming soon ***
