@@ -34,7 +34,7 @@ As the PSJoy server is recording and streaming the PCs audio to your smartphone 
 
 ![Capture RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/4_AllowAudioSignale.PNG)
 
-# 4. Successfully captured the official PS4 Remote Play program
+# 4. General hints
 
 If you have successfully captured the PS4 Remote Play app, you will see a similar result like it is shown in the image below. The PS4 Remote Play program should now think that a Dualshock gamepad is connected. If not, stop the official PS4 Remote Play program and try to re-capture it again. In rare cases this needs several attempts in order to work.
 
