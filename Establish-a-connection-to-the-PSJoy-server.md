@@ -2,6 +2,6 @@
 
 # Connect to the PSJoy server
 
-Once you have successfully installed the PSJoy server and the official PS4 Remote Play app you can finally establish a connection with your PSJoy app to the PSJoy server. If you haven't already configured or installed the PSJoy server or the official PS4 Remote Play program follow [these](https://github.com/grill2010/PSJoy_Server/wiki/Setup-PSJoy-server) instructions.
+Once you have successfully installed the PSJoy server and the official PS4 Remote Play app you can finally establish a connection with your PSJoy app to the PSJoy server. If you haven't already configured or installed the PSJoy server or the official PS4 Remote Play program follow [this guide](https://github.com/grill2010/PSJoy_Server/wiki/Setup-PSJoy-server).
 
 *** coming soon ***
