@@ -28,4 +28,10 @@ The PSJoy app should automatically detect the running PSJoy server on your netwo
 
 If you are successfully connected to the PSJoy server and if the PSJoy server has successfully captured the running PS4 Remote Play program you can either choose if you want to use your smartphone as Dualshock gamepad or if you want to remote control your PS4.
 
+![Home screen connected](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/3_Connected.png?raw=true)
+
+## Dualshock emulation
+
+![Dualshock emulation](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/4_Gamepad.png?raw=true)
+
 *** coming soon ***
