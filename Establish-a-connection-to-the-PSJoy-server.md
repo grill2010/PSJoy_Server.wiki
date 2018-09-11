@@ -44,4 +44,6 @@ On the _Home_ screen click _Remote_. Once the _Remote_ screen is visible you sho
 
 You can also connect your Dulashock gamepad with your Android smartphone via Bluetooth or USB-OTG. Be aware that connected Bluetooth gamepads can interfere the Stream connectivity and speed on many Android devices. It is highly recommended to connect your Dulashock gamepad via USB-OTG.
 
+![Remote established](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/5_Remote_Loaded.png?raw=true)
+
 *** coming soon ***
