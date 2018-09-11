@@ -46,4 +46,4 @@ After the capturing process, the official PS4 Remote Play program should automat
 
 If you have never entered your PS4 Login data you have to provide your PS4 Login-Id and your password. Just click login afterwards and you should be able to establish a connection from the official PS4 Remote Play program to your PS4.
 
-Once the PS4 Remote Play is running and you have successfully captured the program you can finally establish a connection withe your PSJoy app. You can find a detailed instruction [here](https://github.com/grill2010/PSJoy_Server/wiki/Establish-a-connection-to-the-PSJoy-server).
+Once the PS4 Remote Play is running and you have successfully captured the program you can finally establish a connection with your PSJoy app. You can find a detailed instruction [here](https://github.com/grill2010/PSJoy_Server/wiki/Establish-a-connection-to-the-PSJoy-server).
