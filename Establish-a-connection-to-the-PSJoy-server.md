@@ -10,8 +10,22 @@ You can establish a connection via Bluetooth or WiFi. Please note, the Remote fe
 
 # Search on the network for the PSJoy server
 
-In the _Home_ screen of the PSJyoy app click the connect button to open the _Connection_ screen.
+On the _Home_ screen of the PSJoy app click the connect button to open the _Connection_ screen.
 
 ![Home screen not connected](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/1_HomeNotConnected.png?raw=true)
+
+On the _Connection_ screen you can either click on the "_No saved Servers_" logo or on the "_Search server_" button. Be sure that your smartphone is in the same network then your PC and that your firewall or your antivirus program is not blocking the connection attempt. If you didn't changed the port settings be sure that following ports are open:
+
+**TCP** 39696, 39697
+
+**UDP** 39697, 39698, 39705, 39710
+
+![Connect screen](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/2_SearchServer.png?raw=true)
+
+The PSJoy app should automatically detect the running PSJoy server on your network. If the PSJoy server has been found a popup with the server data will be shown. Just click "_Save_" and click the newly created server. If the server is not responding immediately to the connection request please try to reconnect.
+
+# Control your PS4
+
+If you are successfully connected to the PSJoy server and if the PSJoy server has successfully captured the running PS4 Remote Play program you can either choose if you want to use your smartphone as Dualshock gamepad or if you want to remote control your PS4.
 
 *** coming soon ***
