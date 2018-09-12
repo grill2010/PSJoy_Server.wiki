@@ -42,7 +42,7 @@ On the _Home_ screen click _Remote_. Once the _Remote_ screen is visible you sho
 
 ![Remote loading](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/4_Remote_Loading.png?raw=true)
 
-You can also connect your Dulashock gamepad with your Android smartphone via Bluetooth or USB-OTG. Be aware that connected Bluetooth gamepads can interfere the Stream connectivity and speed on many Android devices. It is highly recommended to connect your Dulashock gamepad via USB-OTG.
+You can also connect your Dulashock gamepad with your Android smartphone via Bluetooth or USB-OTG. Be aware that connected Bluetooth gamepads can interfere the Stream connectivity and speed on many Android devices. It is highly recommended to connect your Dulashock gamepad via USB-OTG for optimal performance. If you can not hear any sound while you have connected your Dualshock gamepad you have to go to the developer options on your Android phone and deactivate "_USB audio routing_". This should normally not be necessary but some devices may still route the audio to your Dualshock gamepad.
 
 ![Remote established](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/5_Remote_Loaded.png?raw=true)
 
