@@ -6,7 +6,7 @@
 
 Welcome to **PSJoy** - the tool wich allows you to intercept the official PS4 RemotePlay client on Windows PCs and stream the content to your Android device.
 
-The PSJoy server is able to intercept the official PS4 Remote Play. You can send gamepad commands and forward the remote stream to your smartphone. In order to use PSJoy and to be able to stream the content of your PS4 to your smartphone or to send emulated Dualshock inputs to your PS4, you need to setup and install the official PS4 Remote Play program from Sony on your Windows PC. You can download the offical PS4 Remote Play from the [Sony PS4 Remote Play website](https://remoteplay.dl.playstation.net/remoteplay/lang/en/index.html).
+The PSJoy server is able to intercept the official PS4 Remote Play. You can send gamepad commands and forward the remote stream to your smartphone. In order to use PSJoy and to be able to stream the content from your PS4 to your smartphone or to send emulated Dualshock inputs to your PS4, you need to setup and install the official PS4 Remote Play program from Sony on your Windows PC. You can download the offical PS4 Remote Play from the [Sony PS4 Remote Play website](https://remoteplay.dl.playstation.net/remoteplay/lang/en/index.html).
 
 Below you can find the Requirements to run the PSJoy server:
 
