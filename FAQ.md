@@ -13,3 +13,12 @@ No, unfortunately not. The communication between the real PS4 RemotePlay and the
 ### Can I remote control my PS4 over the internet?
 
 Although the PSJoy server is able to stream the content over the internet when you have enabled port forwarding on your router, it heavily depends on how fast and stable your internet connection is on both your smartphone and your PC. To be able to stream smoothly in local networks was the main focus though. There is no guarantee that you can stream over the internet as fast as in your local network. You can configure the settings in the PSJoy server to optimize parameters for streaming over the internet. E.g. it is recommended to reduce the resolution and the bitrate. Furthermore, increase the FEC percentage and be sure you have set your FPS value in the official PS4 Remote Play program to 30. Hint: for an easy configuration just go to the settings in the PSJoy server and choose optimized for "INTERNET".
+
+### Can I connect more than one device to the PSJoy server?
+
+No. The PSJoy server uses the official PS4 RemotePlay program to interact with your PS4. The official PS4 RemotePlay protocol does not allow multiple connections to a PS4. But a second player can use an original Dualshock gamepad connected to your PS4, so that you can play multiplayer games. Please note: in order to connect an original Dualshock gamepad while remote controlling your PS4 a second PS4 profile is necessary.
+
+### Does PSoy support \"game XY\"?
+
+With the help of the PSJoy server you can basically control every game which is playable via the official PS4 RemotePlay program. Today almost every game can be played via RemotePlay. Please note: if your game is not playable via the official PS4 RemotePlay program you can not control it with PSJoy.
+
