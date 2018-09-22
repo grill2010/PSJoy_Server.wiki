@@ -41,7 +41,7 @@ If the PSJoy server installer gets stuck on your PC you can try to download the 
 
 ### 6. Game support
 
-PSJoy will work in combination with the official PS4 RemotePlay app. PSJoy is treated by the official PS4 RemotePlay program as an ordinary Dualshock gamepad once it is captured. As long as your PS4 game meets the requirement to be playable via the official PS4 RemotePlay program you can control it with PSJoy.
+PSJoy will work in combination with the official PS4 Remote Play program. PSJoy is treated by the official PS4 Remote Play program as an ordinary Dualshock gamepad once it is captured. As long as your PS4 game meets the requirement to be playable via the official PS4 Remote Play program you can control it with PSJoy.
 
 ### 7. Capturing PS4 Remote Play is not working
 
@@ -49,7 +49,7 @@ If the capturing is not working it is most likely because your Antivirus is bloc
 
 ### 8. Video stream is laggy or slow
 
-It is highly recommended to use a wired (Ethernet) connection from your PS4 and your PC to your router or use at least a 5 Ghz WiFi for minimum delays on WiFi. Be sure that there is no delay or lag in the official PS4 RemotePlay application while streaming. PSJoy can only be as fast as the official PS4 RemotePlay. Furthermore, be sure that your PC meets the [hardware requirements](https://github.com/grill2010/PSJoy_Server/wiki#requirements). You can also reduce the stream quality in the PSJoy server in order to speed up the video encoding speed. (E.g. reduce the resolution, reduce the bitrate, increase keyframe inteval)
+It is highly recommended to use a wired (Ethernet) connection from your PS4 and your PC to your router or use at least a 5 Ghz WiFi for minimum delays on WiFi. Be sure that there is no delay or lag in the official PS4 Remote Play program while streaming. PSJoy can only be as fast as the official PS4 Remote Play. Furthermore, be sure that your PC meets the [hardware requirements](https://github.com/grill2010/PSJoy_Server/wiki#requirements). You can also reduce the stream quality in the PSJoy server in order to speed up the video encoding speed. (E.g. reduce the resolution, reduce the bitrate, increase keyframe inteval)
 
 ### 9. Stream over internet has bad quality and is very laggy
 
