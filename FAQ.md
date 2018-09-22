@@ -27,7 +27,7 @@ No. The PSJoy server uses the official PS4 RemotePlay program to interact with y
 
 With the help of the PSJoy server you can basically control every game which is playable via the official PS4 RemotePlay program. Today almost every game can be played via RemotePlay. Please note: if your game is not playable via the official PS4 RemotePlay program you can not control it with PSJoy.
 
-### Why does changing the FPS settings seems to have no effect?
+### Why does changing the FPS settings in the PSJoy server seems to have no effect?
 
 You have to configure the FPS settings in the official PS4 RemotePlay program. The FPS settings in the PSJoy app are only used as fallback when the PSJoy server would not be able to automatically detect the configured FPS value of the official PS4 RemotePlay program. So changing the FPS values in the PSJoy server will not have an effect on the actual FPS of the official PS4 Remote Play program.
 
