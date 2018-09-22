@@ -2,7 +2,9 @@
 
 1. [Why is PSJoy not working on older Windows versions?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-is-psjoy-not-working-on-older-windows-versions)
 2. [Can I establish a connection directly to my PS4?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-establish-a-connection-directly-to-my-ps4)
-3. [Can I remote control my PS4 over the internet?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-establish-a-connection-directly-to-my-ps4)
+3. [Can I remote control my PS4 over the internet?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-remote-control-my-ps4-over-the-internet)
+4. [Can I connect more than one device to the PSJoy server?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-connect-more-than-one-device-to-the-psjoy-server)
+5. [Does PSoy support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psoy-support-game-xy)
 
 ### Why is PSJoy not working on older Windows versions?
 
