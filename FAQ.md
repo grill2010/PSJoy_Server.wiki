@@ -13,7 +13,7 @@ The PSJoy server 1.0.0. is only working on Windows 8.1 and above. The reason why
 
 ### Can I establish a connection directly to my PS4?
 
-No, unfortunately not. The communication between the real PS4 RemotePlay and the PS4 is encrypted and is not freely usable for 3rd Party applications. I made some attempts to reverse engineer the protocol but so far I did not manage to make it work. Maybe one day I can offer an app which is capable of establishing a connection directly to your PS4 without the need of a PC. In the meantime PSJoy with the help of the PSJoy server offers an alternative way to emulate a Dualshock gamepad. Furthermore, you can even remote access your PS4 if you have a fast and stable internet connection.
+No, unfortunately not. The communication between the real PS4 Remote Play and the PS4 is encrypted and is not freely usable for 3rd Party applications. I made some attempts to reverse engineer the protocol but so far I did not manage to make it work. Maybe one day I can offer an app which is capable of establishing a connection directly to your PS4 without the need of a PC. In the meantime PSJoy with the help of the PSJoy server offers an alternative way to emulate a Dualshock gamepad. Furthermore, you can even remote access your PS4 if you have a fast and stable internet connection.
 
 ### Can I remote control my PS4 over the internet?
 
@@ -21,13 +21,13 @@ Although the PSJoy server is able to stream the content over the internet when y
 
 ### Can I connect more than one device to the PSJoy server?
 
-No. The PSJoy server uses the official PS4 RemotePlay program to interact with your PS4. The official PS4 RemotePlay protocol does not allow multiple connections to a PS4. But a second player can use an original Dualshock gamepad connected to your PS4, so that you can play multiplayer games. Please note: in order to connect an original Dualshock gamepad while remote controlling your PS4 a second PS4 profile is necessary.
+No. The PSJoy server uses the official PS4 Remote Play program to interact with your PS4. The official PS4 Remote Play protocol does not allow multiple connections to a PS4. But a second player can use an original Dualshock gamepad connected to your PS4, so that you can play multiplayer games. Please note: in order to connect an original Dualshock gamepad while remote controlling your PS4 a second PS4 profile is necessary.
 
 ### Does PSoy support \"game XY\"?
 
-With the help of the PSJoy server you can basically control every game which is playable via the official PS4 RemotePlay program. Today almost every game can be played via RemotePlay. Please note: if your game is not playable via the official PS4 RemotePlay program you can not control it with PSJoy.
+With the help of the PSJoy server you can basically control every game which is playable via the official PS4 Remote Play program. Today almost every game can be played via Remote Play. Please note: if your game is not playable via the official PS4 Remote Play program you can not control it with PSJoy.
 
 ### Why does changing the FPS settings in the PSJoy server seems to have no effect?
 
-You have to configure the FPS settings in the official PS4 RemotePlay program. The FPS settings in the PSJoy app are only used as fallback when the PSJoy server would not be able to automatically detect the configured FPS value of the official PS4 RemotePlay program. So changing the FPS values in the PSJoy server will not have an effect on the actual FPS of the official PS4 Remote Play program.
+You have to configure the FPS settings in the official PS4 Remote Play program. The FPS settings in the PSJoy app are only used as fallback when the PSJoy server would not be able to automatically detect the configured FPS value of the official PS4 Remote Play program. So changing the FPS values in the PSJoy server will not have an effect on the actual FPS of the official PS4 Remote Play program.
 
