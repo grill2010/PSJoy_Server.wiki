@@ -1,5 +1,15 @@
 # FAQ
 
-1. [Why is PSJoy not working on older Windows versions?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#1-firewall)
+1. [Why is PSJoy not working on older Windows versions?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-is-psjoy-not-working-on-older-windows-versions)
 
 ### Why is PSJoy not working on older Windows versions?
+
+The PSJoy server 1.0.0. is only working on Windows 8.1 and above. The reason why PSJoy is not working on Windows 7 is that you cant't install the official PS4 Remote Play program on a Windows 7 PC. In order to communicate with your PS4 the PSJoy server needs the official PS4 Remote Play program.
+
+### Can I establish a connection directly to my PS4?
+
+No, unfortunately not. The communication between the real PS4 RemotePlay and the PS4 is encrypted and is not freely usable for 3rd Party applications. I made some attempts to reverse engineer the protocol but so far I did not manage to make it work. Maybe one day I can offer an app which is capable of establishing a connection directly to your PS4 without the need of a PC. In the meantime PSJoy with the help of the PSJoy server offers an alternative way to emulate a Dualshock gamepad. Furthermore, you can even remote access your PS4 if you have a fast and stable internet connection.
+
+### Can I remote control my PS4 over the internet?
+
+Although the PSJoy server is able to stream the content over the internet when you have enabled port forwarding on your router, it heavily depends how fast and stable your internet connection is on both your smartphone and your PC. To be able to stream smoothly in local networks was the main focus though. There is no guarantee that you can stream over the internet as fast as in your local network. You can configure the settings in the PSJoy server to optimize parameters for streaming over the internet. E.g. it is recommended to reduce the resolution and the bitrate. Furthermore, increase the FEC percentage and be sure you have set your FPS value in the official PS4 Remote Play program to 30. Hint: for an easy configuration just go to the settings in the PSJoy server and choose optimized for "INTERNET".
