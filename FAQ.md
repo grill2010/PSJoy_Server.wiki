@@ -4,7 +4,7 @@
 2. [Can I establish a connection directly to my PS4?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-establish-a-connection-directly-to-my-ps4)
 3. [Can I remote control my PS4 over the internet?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-remote-control-my-ps4-over-the-internet)
 4. [Can I connect more than one device to the PSJoy server?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-connect-more-than-one-device-to-the-psjoy-server)
-5. [Does PSoy support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psoy-support-game-xy)
+5. [Does PSJoy support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psjoy-support-game-xy)
 6. [Why does changing the FPS settings in the PSJoy server seems to have no effect?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-changing-the-fps-settings-in-the-psjoy-server-seems-to-have-no-effect)
 
 ### Why is PSJoy not working on older Windows versions?
@@ -23,7 +23,7 @@ Although the PSJoy server is able to stream the content over the internet when y
 
 No. The PSJoy server uses the official PS4 Remote Play program to interact with your PS4. The official PS4 Remote Play protocol does not allow multiple connections to a PS4. But a second player can use an original Dualshock gamepad connected to your PS4, so that you can play multiplayer games. Please note: in order to connect an original Dualshock gamepad while remote controlling your PS4 a second PS4 profile is necessary.
 
-### Does PSoy support \"game XY\"?
+### Does PSJoy support \"game XY\"?
 
 With the help of the PSJoy server you can basically control every game which is playable via the official PS4 Remote Play program. Today almost every game can be played via Remote Play. Please note: if your game is not playable via the official PS4 Remote Play program you can not control it with PSJoy.
 
