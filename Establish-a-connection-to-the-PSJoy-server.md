@@ -14,7 +14,7 @@ On the _Home_ screen of the PSJoy app click the connect button to open the _Conn
 
 ![Home screen not connected](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/1_HomeNotConnected.png?raw=true)
 
-On the _Connection_ screen you can either click on the "_No saved Servers_" logo or on the "_Search server_" button. Be sure that your smartphone is in the same network then your PC and that your firewall or your antivirus program is not blocking the connection attempt. If you didn't changed the port settings be sure that following ports are open:
+On the _Connection_ screen you can either click on the "_No saved Servers_" logo or on the "_Search server_" button. Be sure that your smartphone is on the same network then your PC and that your firewall or your antivirus program is not blocking the connection attempt. If you didn't changed the port settings be sure that following ports are open:
 
 **TCP** 39696, 39697
 
