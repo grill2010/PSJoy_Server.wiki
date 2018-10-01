@@ -49,11 +49,11 @@ If the capturing is not working it is most likely because your Antivirus is bloc
 
 ### 8. Video stream is laggy or slow
 
-It is highly recommended to use a wired (Ethernet) connection from your PS4 and your PC to your router or use at least a 5 Ghz WiFi for minimum delays on WiFi. Be sure that there is no delay or lag in the official PS4 Remote Play program while streaming. PSJoy can only be as fast as the official PS4 Remote Play. Furthermore, be sure that your PC meets the [hardware requirements](https://github.com/grill2010/PSJoy_Server/wiki#requirements). You can also reduce the stream quality in the PSJoy server in order to speed up the video encoding speed. (E.g. reduce the resolution, reduce the bitrate, increase keyframe inteval)
+It is highly recommended to use a wired (Ethernet) connection from your PS4 and your PC to your router or use at least a 5 Ghz WiFi for minimum delays on WiFi. Be sure that there is no delay or lag in the official PS4 Remote Play program while streaming. PSJoy can only be as fast as the official PS4 Remote Play. Furthermore, be sure that your PC meets the [hardware requirements](https://github.com/grill2010/PSJoy_Server/wiki#requirements). You can also reduce the stream quality in the PSJoy server in order to speed up the video encoding speed. (E.g. reduce the resolution, reduce the bitrate, increase keyframe inteval). If it is still not working try to stop the PSJoy server and the PSJoy app. Disconnect your PC and your smartphone from the current connected network. Reconnect to the network and restart the PSJoy app and the PSJoy server.
 
 ### 9. Stream over internet has bad quality and is very laggy
 
-To stream the content from your PC to your smartphone over the internet you require a very fast connection on both your PC and your Smartphone. In order to reduce errors in the stream you can increase the FEC percentage in the DroidJoy server settings. A recommended FEC value for streaming over the internet is 35. Please note that a higher FEC percentage requires more bandwidth.
+To stream the content from your PC to your smartphone over the internet you require a very fast connection on both your PC and your Smartphone. In order to reduce errors in the stream you can increase the FEC percentage in the DroidJoy server settings. A recommended FEC value for streaming over the internet is 35. Please note that a higher FEC percentage requires more bandwidth. If it is still not working try to stop the PSJoy server and the PSJoy app. Disconnect your PC and your smartphone from the current connected network. Reconnect to the network and restart the PSJoy app and the PSJoy server.
 
 ### 10. No video displayed on smartphone
 
