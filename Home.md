@@ -30,7 +30,7 @@ If you didn't changed the port settings be sure that following ports are open:
 
 # Port forwarding
 
-In order to use PSJoy over the internet you must configure port forwarding on your router. If you haven't changed the port settings following ports must be forwarded:
+In order to use PSJoy over the internet you have to configure port forwarding on your router. Please note, you must have a very fast and stable internet connection to stream over the internet and it is strongly recommended to use a FEC value of at least 35 in the advanced settings of your PSJoy server. If you haven't changed the port settings following ports must be forwarded:
 
 **TCP** 39696, 39697
 
