@@ -28,6 +28,14 @@ If you didn't changed the port settings be sure that following ports are open:
 
 **UDP** 39697, 39698, 39705, 39710
 
+# Port forwarding
+
+In order to use PSJoy over the internet you must configure port forwarding on your router. If you haven't changed the port settings following ports must be forwarded:
+
+**TCP** 39696, 39697
+
+**UDP** 39697, 39698, 39705, 39710
+
 # Questions, Bugs, Help?
 
 If you encounter some bugs or if you need some help and you could not find a solution to your problem, don't hesitate to contact me at f.grill160@gmail.com. I will try to answer as soon as possible. Please note: I'm just a single person so it may take a while for me to answer.
