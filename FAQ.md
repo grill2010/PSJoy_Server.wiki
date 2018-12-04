@@ -6,7 +6,7 @@
 4. [Can I connect more than one device to the PSJoy server?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-connect-more-than-one-device-to-the-psjoy-server)
 5. [Does PSJoy support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psjoy-support-game-xy)
 6. [Why does changing the FPS settings in the PSJoy server seems to have no effect?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-changing-the-fps-settings-in-the-psjoy-server-seems-to-have-no-effect)
-7. [Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy app?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-changing-the-fps-settings-in-the-psjoy-server-seems-to-have-no-effect)
+7. [Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy app?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-the-blue-please-wait-screen-never-disappear-in-the-remote-view-of-the-psjoy-app)
 
 ### Why is PSJoy not working on older Windows versions?
 
