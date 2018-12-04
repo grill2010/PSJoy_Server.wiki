@@ -6,6 +6,7 @@
 4. [Can I connect more than one device to the PSJoy server?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-connect-more-than-one-device-to-the-psjoy-server)
 5. [Does PSJoy support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psjoy-support-game-xy)
 6. [Why does changing the FPS settings in the PSJoy server seems to have no effect?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-changing-the-fps-settings-in-the-psjoy-server-seems-to-have-no-effect)
+7. [Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy app?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-changing-the-fps-settings-in-the-psjoy-server-seems-to-have-no-effect)
 
 ### Why is PSJoy not working on older Windows versions?
 
@@ -31,3 +32,6 @@ With the help of the PSJoy server you can basically control every game which is 
 
 You have to configure the FPS settings in the official PS4 Remote Play program. The FPS settings in the PSJoy app are only used as fallback when the PSJoy server would not be able to automatically detect the configured FPS value of the official PS4 Remote Play program. So changing the FPS values in the PSJoy server will not have an effect on the actual FPS of the official PS4 Remote Play program.
 
+### Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy app?
+
+Be sure that you have successfully captured the official PS4 Remote Play process and that the remote stream is started. If everything is started and you are still not able to receive the stream it is probably just your antivirus or your firewall which are blocking the connection. You have to make an exception for the PSJoy server in order to make it work.
