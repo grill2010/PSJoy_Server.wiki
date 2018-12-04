@@ -7,6 +7,7 @@
 5. [Does PSJoy support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psjoy-support-game-xy)
 6. [Why does changing the FPS settings in the PSJoy server seems to have no effect?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-changing-the-fps-settings-in-the-psjoy-server-seems-to-have-no-effect)
 7. [Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy app?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-the-blue-please-wait-screen-never-disappear-in-the-remote-view-of-the-psjoy-app)
+8. [Why do I always receive a "Handshake failed" error in the PSJoy app during the connect process?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-the-blue-please-wait-screen-never-disappear-in-the-remote-view-of-the-psjoy-app)
 
 ### Why is PSJoy not working on older Windows versions?
 
@@ -35,3 +36,7 @@ You have to configure the FPS settings in the official PS4 Remote Play program. 
 ### Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy app?
 
 Be sure that you have successfully captured the official PS4 Remote Play process and that the remote stream is started. If everything is started and you are still not able to receive the stream it is probably just your antivirus or your firewall which are blocking the connection. You have to make an exception for the PSJoy server in order to make it work.
+
+### Why do I always receive a "Handshake failed" error in the PSJoy app during the connect process?
+
+Sometimes this can happen because of network timeouts. Just try it a few more times, usually it will work after 2 or 3 attempts. If not then please restart the PSJoy server and the PSJoy app and check if the antivirus or the firewall on your PC are not blocking the connection attempt.
