@@ -32,7 +32,7 @@ If you are successfully connected to the PSJoy server and if the PSJoy server ha
 
 ## Dualshock emulation
 
-On the _Home_ screen click _Gamepad_ and choose a gamepad profile. You can also create a custom gamepad layout by click _Customize_ on the _Home_ screen. Be sure that the official PS4 Remote Play program is successfully connected to your PS4. Please note, Dualshock Touchpad emulation is currently not supported.
+On the _Home_ screen click _Gamepad_ and choose a gamepad profile. You can also create a custom gamepad layout by click _Customize_ on the _Home_ screen. Be sure that the official PS4 Remote Play program is successfully connected to your PS4.
 
 ![Dualshock emulation](https://github.com/grill2010/grill2010.github.io/blob/master/images/psJoy/psJoyConnect/4_Gamepad.png?raw=true)
 
