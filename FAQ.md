@@ -1,6 +1,6 @@
 # FAQ
 
-1. [Why is PSJoy not working on older Windows versions?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-is-psjoy-not-working-on-older-windows-versions)
+1. [Why is the PSJoy server not working on older Windows versions?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-is-psjoy-not-working-on-older-windows-versions)
 2. [Can I establish a connection directly to my PS4?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-establish-a-connection-directly-to-my-ps4)
 3. [Can I remote control my PS4 over the internet?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-remote-control-my-ps4-over-the-internet)
 4. [Can I connect more than one device to the PSJoy server?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-connect-more-than-one-device-to-the-psjoy-server)
@@ -9,7 +9,7 @@
 7. [Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy/ ShockPad app?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-the-blue-please-wait-screen-never-disappear-in-the-remote-view-of-the-psjoy-app)
 8. [Why do I always receive a "Handshake failed" error in the PSJoy app during the connect process?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-do-i-always-receive-a-handshake-failed-error-in-the-psjoy-shockpad-app-during-the-connect-process)
 
-### Why is PSJoy not working on older Windows versions?
+### Why is the PSJoy server not working on older Windows versions?
 
 The PSJoy server 1.0.0. is only working on Windows 8.1 and above. The reason why PSJoy is not working on Windows 7 is that you cant't install the official PS4 Remote Play program on a Windows 7 PC. In order to communicate with your PS4 the PSJoy server needs the official PS4 Remote Play program.
 
