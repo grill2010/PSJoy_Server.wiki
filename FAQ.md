@@ -4,7 +4,7 @@
 2. [Can I establish a connection directly to my PS4?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-establish-a-connection-directly-to-my-ps4)
 3. [Can I remote control my PS4 over the internet?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-remote-control-my-ps4-over-the-internet)
 4. [Can I connect more than one device to the PSJoy server?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#can-i-connect-more-than-one-device-to-the-psjoy-server)
-5. [Does PSJoy support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psjoy-support-game-xy)
+5. [Does PSJoy/ ShockPad support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psjoy-shockpad-support-game-xy)
 6. [Why does changing the FPS settings in the PSJoy server seems to have no effect?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-changing-the-fps-settings-in-the-psjoy-server-seems-to-have-no-effect)
 7. [Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy/ ShockPad app?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-the-blue-please-wait-screen-never-disappear-in-the-remote-view-of-the-psjoy-app)
 8. [Why do I always receive a "Handshake failed" error in the PSJoy app during the connect process?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-do-i-always-receive-a-handshake-failed-error-in-the-psjoy-shockpad-app-during-the-connect-process)
