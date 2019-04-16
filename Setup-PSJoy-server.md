@@ -30,7 +30,7 @@ After the PS4 Remote Play program has been successfully launched you can click "
 
 ![Capture RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/3_CaptureRemotePlay.PNG)
 
-As the PSJoy server is recording and streaming the PCs audio to your smartphone you might get a warning from your antivirus software too. You can find such an example warning dialog in the image below. Please be aware that if you do not grant the PSJoy server access to record your PCs audio you will not be able to stream the sound to your smartphone.
+As the PSJoy server is recording and streaming the PCs audio to your smartphone you might get a warning from your antivirus software too. You can find such an example warning dialog in the image below. Please be aware that if you do not grant the PSJoy server access to record your PCs audio you will not be able to stream the sound to your smartphone. If you are only using the PSJoy server with the ShockPad app you can disable the audio and streaming capturing in the settings of the PSJoy server.
 
 ![Capture RemotePlay](http://grill2010.github.io/images/psJoy/psJoySetup/4_AllowAudioSignale.PNG)
 
