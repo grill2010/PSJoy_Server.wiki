@@ -31,12 +31,12 @@ With the help of the PSJoy server you can basically control every game which is 
 
 ### Why does changing the FPS settings in the PSJoy server seems to have no effect?
 
-You have to configure the FPS settings in the official PS4 Remote Play program. The FPS settings in the PSJoy app are only used as fallback when the PSJoy server would not be able to automatically detect the configured FPS value of the official PS4 Remote Play program. So changing the FPS values in the PSJoy server will not have an effect on the actual FPS of the official PS4 Remote Play program.
+You have to configure the FPS settings in the official PS4 Remote Play program. The FPS settings in the PSJoy server are only used as fallback when the PSJoy server would not be able to automatically detect the configured FPS value of the official PS4 Remote Play program. So changing the FPS values in the PSJoy server will not have an effect on the actual FPS of the official PS4 Remote Play program.
 
 ### Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy app?
 
 Be sure that you have successfully captured the official PS4 Remote Play process and that the remote stream is started. If everything is started and you are still not able to receive the stream it is probably just your antivirus or your firewall which are blocking the connection. You have to make an exception for the PSJoy server in order to make it work.
 
-### Why do I always receive a "Handshake failed" error in the PSJoy app during the connect process?
+### Why do I always receive a "Handshake failed" error in the PSJoy/ ShockPad app during the connect process?
 
-Sometimes this can happen because of network timeouts. Just try it a few more times, usually it will work after 2 or 3 attempts. If not then please restart the PSJoy server and the PSJoy app and check if the antivirus or the firewall on your PC are not blocking the connection attempt.
+Sometimes this can happen because of network timeouts. Just try it a few more times, usually it will work after 2 or 3 attempts. If not then please restart the PSJoy server and the PSJoy/ ShockPad app and check if the antivirus or the firewall on your PC are not blocking the connection attempt.
