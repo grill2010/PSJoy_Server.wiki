@@ -7,7 +7,7 @@
 5. [Does PSJoy/ ShockPad support \"game XY\"?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#does-psjoy-shockpad-support-game-xy)
 6. [Why does changing the FPS settings in the PSJoy server seems to have no effect?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-changing-the-fps-settings-in-the-psjoy-server-seems-to-have-no-effect)
 7. [Why does the blue "Please wait" screen never disappear in the remote view of the PSJoy/ ShockPad app?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-does-the-blue-please-wait-screen-never-disappear-in-the-remote-view-of-the-psjoy-app)
-8. [Why do I always receive a "Handshake failed" error in the PSJoy app during the connect process?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-do-i-always-receive-a-handshake-failed-error-in-the-psjoy-shockpad-app-during-the-connect-process)
+8. [Why do I always receive a "Handshake failed" error in the PSJoy/ ShockPad app during the connect process?](https://github.com/grill2010/PSJoy_Server/wiki/FAQ#why-do-i-always-receive-a-handshake-failed-error-in-the-psjoy-shockpad-app-during-the-connect-process)
 
 ### Why is the PSJoy server not working on older Windows versions?
 
